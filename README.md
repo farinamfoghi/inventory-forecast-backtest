@@ -45,7 +45,7 @@ python -m pip install -r requirements.txt
 python src/run_analysis.py --require-raw
 ```
 
-The strict command checks both exact CSVs and validates their agreement. The standalone notebook is under `notebooks/01_decision_analysis.ipynb`.
+The strict command checks both exact CSVs and validates their agreement. The standalone notebook is under [notebooks/01_decision_analysis.ipynb](notebooks/01_decision_analysis.ipynb).
 
 ## Sources and references
 
@@ -53,6 +53,5 @@ The strict command checks both exact CSVs and validates their agreement. The sta
 - [Published product shortlist](https://reasonandresult.com/wp-content/uploads/rr-evidence/decision-comparisons/forecast-trial-by-product.csv)
 - [Published raw forecast file](https://reasonandresult.com/wp-content/uploads/rr-evidence/forecast-validation-source.csv)
 - [Farinam Lab 0.5.0](https://pypi.org/project/farinam-lab/)
-- Kaggle dataset and notebook URLs are pending actual publication and verification.
 
-The two original synthetic CSVs are dedicated under [CC0 1.0](data/LICENSE-CC0.txt) with owner approval. Original code is [MIT](LICENSE). See [data provenance](DATA_RIGHTS.md).
+The two original synthetic CSVs are dedicated under [CC0 1.0](data/LICENSE-CC0.txt). Original code is [MIT](LICENSE). See [data provenance](DATA_RIGHTS.md).
