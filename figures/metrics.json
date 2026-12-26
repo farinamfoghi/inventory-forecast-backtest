@@ -1,0 +1,43 @@
+{
+  "products": 36,
+  "full_period_wins": 28,
+  "both_halves_wins": 18,
+  "excluded_by_consistency": 10,
+  "average_mae_improvement_rounded_source": 1.0235555555555556,
+  "pattern_counts": {
+    "Both halves": 18,
+    "First only": 6,
+    "Second only": 8,
+    "Neither": 4
+  },
+  "threshold_sensitivity": {
+    "0": 18,
+    "0.25": 15,
+    "0.5": 14,
+    "1": 7,
+    "2": 3
+  },
+  "raw_audit": {
+    "raw_rows": 2808,
+    "raw_dates": 78,
+    "start": "2025-10-01",
+    "end": "2025-12-17",
+    "first_half_end": "2025-11-08",
+    "baseline_mae": 9.488960113960115,
+    "model_mae": 8.46543875550374,
+    "nonoverlap_rows": 216,
+    "nonoverlap_baseline_mae": 9.00925925925926,
+    "nonoverlap_model_mae": 8.373090515626753,
+    "nonoverlap_origins": [
+      "2025-10-01",
+      "2025-10-15",
+      "2025-10-29",
+      "2025-11-12",
+      "2025-11-26",
+      "2025-12-10"
+    ],
+    "full_period_wins": 28,
+    "both_halves_wins": 18,
+    "shortlist_match": true
+  }
+}
