@@ -55,3 +55,7 @@ The strict command checks both exact CSVs and validates their agreement. The sta
 - [Farinam Lab 0.5.0](https://pypi.org/project/farinam-lab/)
 
 The two original synthetic CSVs are dedicated under [CC0 1.0](data/LICENSE-CC0.txt). Original code is [MIT](LICENSE). See [data provenance](DATA_RIGHTS.md).
+
+## Kaggle dataset
+
+[Inventory Forecast vs. Naive Baseline Backtest](https://www.kaggle.com/datasets/farinamfoghi/inventory-forecast-backtest) provides the exact source CSVs and their data dictionary.
