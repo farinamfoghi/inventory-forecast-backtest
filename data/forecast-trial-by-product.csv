@@ -1,0 +1,37 @@
+product_index,units_of_MAE_improvement_first_39_origins,units_of_MAE_improvement_last_39_origins,trial_decision
+0,-0.233,-0.85,Keep current rule
+1,-0.727,0.437,Keep current rule
+2,1.185,0.505,Shadow trial
+3,-0.607,1.266,Keep current rule
+4,0.809,4.893,Shadow trial
+5,0.815,4.794,Shadow trial
+6,0.268,0.025,Shadow trial
+7,1.322,2.118,Shadow trial
+8,3.307,-2.363,Keep current rule
+9,5.254,1.06,Shadow trial
+10,-0.389,0.084,Keep current rule
+11,5.702,6.974,Shadow trial
+12,1.729,0.047,Shadow trial
+13,2.625,2.763,Shadow trial
+14,4.553,2.172,Shadow trial
+15,-0.314,1.097,Keep current rule
+16,3.048,-3.594,Keep current rule
+17,0.931,0.7,Shadow trial
+18,2.459,-0.59,Keep current rule
+19,-0.124,1.615,Keep current rule
+20,0.068,-0.028,Keep current rule
+21,1.311,0.896,Shadow trial
+22,2.333,1.153,Shadow trial
+23,4.28,-1.287,Keep current rule
+24,-0.48,0.83,Keep current rule
+25,-1.21,-0.045,Keep current rule
+26,0.214,2.642,Shadow trial
+27,-0.474,0.093,Keep current rule
+28,1.957,-0.612,Keep current rule
+29,1.205,1.149,Shadow trial
+30,-0.14,-0.826,Keep current rule
+31,1.781,0.995,Shadow trial
+32,0.799,2.029,Shadow trial
+33,-0.096,0.869,Keep current rule
+34,0.341,0.475,Shadow trial
+35,-0.485,-0.807,Keep current rule
